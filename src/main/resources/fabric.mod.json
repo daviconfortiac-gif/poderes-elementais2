@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "poderes_elementais",
+  "version": "${version}",
+  "name": "Poderes Elementais",
+  "description": "Fogo, Agua, Terra, Ar e Raio com particulas novas e animacao da mao real.",
+  "authors": ["voce"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.poderes.elementais.ElementosMod"],
+    "client": ["com.poderes.elementais.ElementosClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
